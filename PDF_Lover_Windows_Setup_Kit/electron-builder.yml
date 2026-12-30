@@ -1,0 +1,43 @@
+appId: com.pdflover.desktop
+productName: PDF Lover
+copyright: Copyright © 2026 PDF Lover
+directories:
+  output: ../release
+  buildResources: build
+files:
+  - electron/**/*
+  - app/**/*
+  - package.json
+asar: true
+asarUnpack:
+  - "**/*.node"
+  - "app/**/*"
+win:
+  icon: app/icon.ico
+  signAndEditExecutable: true
+  forceCodeSigning: false
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: PDF Lover
+  artifactName: "PDF Lover Setup ${version}.exe"
+  uninstallDisplayName: "PDF Lover"
+portable:
+  artifactName: "PDF Lover Portable ${version}.exe"
+fileAssociations:
+  - ext: pdf
+    name: PDF Document
+    description: Open PDF document in PDF Lover
+    role: Editor
+    icon: app/icon.ico

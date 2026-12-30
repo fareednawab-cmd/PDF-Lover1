@@ -1,0 +1,6 @@
+{
+  "name": "PDF Lover",
+  "description": "The all-in-one PDF reader, editor, and converter. Read and edit PDF content, add signatures and annotations, and export effortlessly to Word (.docx) or Excel (.xlsx).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
